@@ -1,0 +1,8 @@
+{
+  "name": "Remix Carrom Board Game",
+  "description": "A realistic top-down 2D carrom board game featuring accurate physics, local two-player turn-based gameplay, official rules (fouls, queen covering), score tracking, and immersive Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
